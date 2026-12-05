@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="190" viewBox="0 0 490 190">
+  <defs>
+    <linearGradient id="nativeChartGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0.0"/>
+    </linearGradient>
+    <style><![CDATA[
+      svg, text, rect, circle, path { cursor: default; }
+    ]]></style>
+  </defs>
+
+  <rect x="1" y="1" width="488" height="188" rx="10" ry="10" fill="#161b22" fill-opacity="0.65" stroke="#30363d" stroke-width="1.5" />
+  
+  <!-- Header Bar -->
+  <path d="M 1 11 A 10 10 0 0 1 11 1 H 479 A 10 10 0 0 1 489 11 V 36 H 1 Z" fill="#21262d" fill-opacity="0.8" />
+  <line x1="1" y1="36" x2="489" y2="36" stroke="#30363d" stroke-width="1" opacity="0.6" />
+
+  <g transform="translate(16, 11)">
+    <path d="M1.5 1.75a.75.75 0 0 0-1.5 0v12.5c0 .966.784 1.75 1.75 1.75h12.5a.75.75 0 0 0 0-1.5H1.75a.25.25 0 0 1-.25-.25V1.75Z" fill="#58a6ff"/>
+  </g>
+  <text x="38" y="23" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#f0f6fc">Contribution Activity Graph</text>
+  <text x="474" y="23" text-anchor="end" font-family="ui-monospace, monospace" font-size="10.5" fill="#8b949e">Activity Overview</text>
+
+  <!-- Grid Lines -->
+  <g opacity="0.4" stroke="#30363d" stroke-dasharray="2 2">
+    <line x1="30" y1="60" x2="460" y2="60" />
+    <line x1="30" y1="90" x2="460" y2="90" />
+    <line x1="30" y1="120" x2="460" y2="120" />
+    <line x1="30" y1="150" x2="460" y2="150" />
+  </g>
+
+  <!-- Curve Fill Path -->
+  <path d="M 30 145 Q 90 120 150 110 T 270 125 T 390 100 T 450 135 V 150 H 30 Z" fill="url(#nativeChartGrad)" />
+  <path d="M 30 145 Q 90 120 150 110 T 270 125 T 390 100 T 450 135" fill="none" stroke="#58a6ff" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Data Dots -->
+  <circle cx="90" cy="120" r="3" fill="#58a6ff"/>
+  <circle cx="150" cy="110" r="3" fill="#58a6ff"/>
+  <circle cx="270" cy="125" r="3" fill="#58a6ff"/>
+  <circle cx="390" cy="100" r="3" fill="#58a6ff"/>
+
+  <!-- Month Axis Labels -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#8b949e" text-anchor="middle">
+    <text x="30" y="168">Jan</text>
+    <text x="100" y="168">Mar</text>
+    <text x="170" y="168">May</text>
+    <text x="240" y="168">Jul</text>
+    <text x="310" y="168">Sep</text>
+    <text x="380" y="168">Nov</text>
+    <text x="450" y="168">Dec</text>
+  </g>
+</svg>
