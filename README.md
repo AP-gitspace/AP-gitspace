@@ -1,5 +1,5 @@
 <div align="center">
-<img src="title/Welcome.webp" alt="Welcome Showcase" width="30%" />
+<img src="title/Welcome.gif" alt="Welcome Showcase" width="30%" />
 
 <!-- Header Terminal Animation SVG -->
 <img src="assets/terminal_header_v2.svg" alt="Terminal Header" width="100%"/>
