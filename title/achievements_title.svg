@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="31" viewBox="0 0 290 31" role="img" aria-label="ACHIEV EMENTS">
+  <defs>
+    <!-- Matte off-white gradient for the first text segment -->
+    <linearGradient id="ACHIEVEMENTS_whiteGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#edf1f5"/>
+      <stop offset="100%" stop-color="#d5dde6"/>
+    </linearGradient>
+
+    <!-- Slightly deeper luminous sapphire-blue glassy gradient -->
+    <linearGradient id="ACHIEVEMENTS_glassBlueGrad" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0%" stop-color="#7ec4ff"/>
+      <stop offset="28%" stop-color="#388bfd"/>
+      <stop offset="68%" stop-color="#1756bf"/>
+      <stop offset="100%" stop-color="#0b3a80"/>
+    </linearGradient>
+
+    <!-- Subtle top glass reflection overlay -->
+    <linearGradient id="ACHIEVEMENTS_glassTopSheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.3"/>
+      <stop offset="46%" stop-color="#e0f2fe" stop-opacity="0.06"/>
+      <stop offset="52%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Sleek ice-blue metallic bevel rim -->
+    <linearGradient id="ACHIEVEMENTS_chromeRimGrad" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="35%" stop-color="#68b5ff"/>
+      <stop offset="70%" stop-color="#1d63cc"/>
+      <stop offset="100%" stop-color="#9ad0ff"/>
+    </linearGradient>
+
+    <!-- High-contrast glassy interior light sweep gradient -->
+    <linearGradient id="ACHIEVEMENTS_shineBeamGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#79c0ff" stop-opacity="0.45"/>
+      <stop offset="44%" stop-color="#e0f2fe" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="56%" stop-color="#e0f2fe" stop-opacity="0.9"/>
+      <stop offset="78%" stop-color="#79c0ff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Bright white-ice border glint when the light beam hits -->
+    <linearGradient id="ACHIEVEMENTS_borderShineGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#bae6fd" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="70%" stop-color="#bae6fd" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Mask strictly isolating the glassy blue fill -->
+    <mask id="ACHIEVEMENTS_blueTextMask">
+      <rect x="0" y="0" width="290" height="31" fill="#000000"/>
+      <text x="145.0" y="25.0" text-anchor="middle" class="hdr-text">
+        <tspan fill="#000000">ACHIEV</tspan><tspan fill="#ffffff">EMENTS</tspan>
+      </text>
+    </mask>
+
+    <!-- Mask strictly isolating the 3D chrome border rim -->
+    <mask id="ACHIEVEMENTS_blueBorderMask">
+      <rect x="0" y="0" width="290" height="31" fill="#000000"/>
+      <text x="145.0" y="25.0" text-anchor="middle" class="hdr-text">
+        <tspan fill="none" stroke="none">ACHIEV</tspan><tspan fill="none" stroke="#ffffff" stroke-width="1.5">EMENTS</tspan>
+      </text>
+    </mask>
+
+    <style><![CDATA[
+      .hdr-top-text {
+        font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Montserrat', 'Inter', Helvetica, Arial, sans-serif;
+        font-size: 10px;
+        font-weight: 800;
+        font-style: italic;
+        letter-spacing: 1.3px;
+        cursor: default;
+      }
+      .hdr-text {
+        font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Montserrat', 'Inter', Helvetica, Arial, sans-serif;
+        font-size: 25px;
+        font-weight: 800;
+        font-style: italic;
+        letter-spacing: 1.3px;
+        cursor: default;
+      }
+      .shine-sweep {
+        animation: glassShineSweep 3.4s ease-in-out infinite;
+      }
+      @keyframes glassShineSweep {
+        0% { transform: translateX(-133px) skewX(-24deg); }
+        62%, 100% { transform: translateX(325px) skewX(-24deg); }
+      }
+    ]]></style>
+  </defs>
+
+  <!-- 3D Extrusion Depth Stack (sleek offset layers behind blue text) -->
+  <text x="146.35" y="26.45" text-anchor="middle" class="hdr-text">
+    <tspan fill="none">ACHIEV</tspan><tspan fill="#082147" stroke="#082147" stroke-width="1.3" stroke-linejoin="round">EMENTS</tspan>
+  </text>
+  <text x="145.7" y="25.75" text-anchor="middle" class="hdr-text">
+    <tspan fill="none">ACHIEV</tspan><tspan fill="#0d3570" stroke="#0d3570" stroke-width="1.3" stroke-linejoin="round">EMENTS</tspan>
+  </text>
+
+  <!-- Outer Glassy Bevel Border (painted behind face) -->
+  <text x="145.0" y="25.0" text-anchor="middle" class="hdr-text">
+    <tspan fill="none">ACHIEV</tspan><tspan fill="none" stroke="url(#ACHIEVEMENTS_chromeRimGrad)" stroke-width="1.35" stroke-linejoin="round">EMENTS</tspan>
+  </text>
+
+  <!-- Glassy Blue Face + Subtle Top Glass Reflection -->
+  <text x="145.0" y="25.0" text-anchor="middle" class="hdr-text">
+    <tspan fill="url(#ACHIEVEMENTS_whiteGrad)">ACHIEV</tspan><tspan fill="url(#ACHIEVEMENTS_glassBlueGrad)" stroke="#09295c" stroke-width="0.3" stroke-linejoin="round">EMENTS</tspan>
+  </text>
+  <text x="145.0" y="25.0" text-anchor="middle" class="hdr-text">
+    <tspan fill="none">ACHIEV</tspan><tspan fill="url(#ACHIEVEMENTS_glassTopSheen)">EMENTS</tspan>
+  </text>
+
+  <!-- Animated Left-to-Right Glassy Shining Light Inside Blue Letters -->
+  <g mask="url(#ACHIEVEMENTS_blueTextMask)">
+    <rect class="shine-sweep" x="0" y="-10" width="98" height="51" fill="url(#ACHIEVEMENTS_shineBeamGrad)"/>
+  </g>
+
+  <!-- Animated Border Glint When Shining Light Hits the 3D Chrome Rim -->
+  <g mask="url(#ACHIEVEMENTS_blueBorderMask)">
+    <rect class="shine-sweep" x="0" y="-10" width="98" height="51" fill="url(#ACHIEVEMENTS_borderShineGrad)"/>
+  </g>
+</svg>

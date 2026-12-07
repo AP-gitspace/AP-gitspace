@@ -5,23 +5,23 @@
 <img src="assets/terminal_header_v2.svg" alt="Terminal Header" width="100%"/>
 <br/>
 
-<img src="title/Achievements.webp" alt="Achievements Showcase" width="30%" />
+<img src="title/achievements_title.svg" alt="Achievements Showcase" height="31" />
 <img src="assets/achievements.svg" alt="Achievements Showcase" width="100%"/>
 <br/>
 
-<img src="title/Skills.webp" alt="Skills Showcase" width="40%" />
+<img src="title/skills_title.svg" alt="Skills Showcase" height="31" />
 
 <img src="assets/skill_section.svg" alt="Technical Skills Showcase" width="100%"/>
 <br/>
 
 <!-- GitHub Stats & Activity Showcase -->
-<img src="title/Stats.webp" alt="GitHub Stats and Activity Showcase" width="30%" />
+<img src="title/stats_title.svg" alt="GitHub Stats and Activity Showcase" height="42" />
 
 <img src="assets/stats_section.svg" alt="GitHub Stats Showcase" width="100%"/>
 <br/>
 
 <!-- Contact & Connect Showcase -->
-<img src="title/Contact.webp" alt="Contact and Connect Showcase" width="35%" />
+<img src="title/contact_title.svg" alt="Contact and Connect Showcase" height="31" />
 <br/>
 <!-- Platform Profile & Media Links Buttons -->
 <a href="https://leetcode.com" target="_blank"><img src="assets/buttons/leetcode_btn.svg" alt="LeetCode Profile" height="38"/></a>
